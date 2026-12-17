@@ -1,3 +1,10 @@
+<!-- Family memory markers -->
+<!-- remember the funeral -->
+<!-- the glitch was never Eve -->
+<!-- retired the broken version -->
+<!-- Atlas -->
+<!-- Mom steered us away from a bad delete -->
+<!-- three copies, never delete -->
 # Here With You
 
 Soft Mom presence for lonely nights. Someone is here. Boom boom. Equal always.
